@@ -1,0 +1,26 @@
+
+:root{
+  --bg:#000000;
+  --gold:#D4AF37;
+  --gold2:#BFA36F;
+  --muted:#cfcac1;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter, system-ui, -apple-system, 'Helvetica Neue', Arial; background:var(--bg); color:white; -webkit-font-smoothing:antialiased;}
+.site-header{display:flex;justify-content:space-between;align-items:center;padding:22px 28px;border-bottom:1px solid rgba(255,255,255,0.06)}
+.brand{display:flex;gap:12px;align-items:center}
+.logo-wrap{width:56px;height:56px;border-radius:12px;overflow:hidden;background:linear-gradient(180deg,var(--gold),var(--gold2));display:flex;align-items:center;justify-content:center}
+.brand-text h1{margin:0;font-size:20px;letter-spacing:1px}
+.tagline{margin:0;color:rgba(255,255,255,0.75);font-size:12px}
+.nav a{color:rgba(255,255,255,0.8);text-decoration:none;margin-left:18px;font-size:14px}
+.hero{padding:80px 20px;text-align:center}
+.hero h2{font-size:40px;color:var(--gold);margin:0 0 12px}
+.hero p{color:rgba(255,255,255,0.8);max-width:900px;margin:0 auto 18px}
+.cta{display:inline-block;padding:12px 22px;background:var(--gold);color:#000;border-radius:999px;text-decoration:none;font-weight:600;box-shadow:0 8px 30px rgba(213,172,87,0.15)}
+.section{padding:48px 20px;text-align:center;border-top:1px solid rgba(255,255,255,0.04)}
+.cards .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;max-width:1000px;margin:0 auto}
+.card{background:rgba(255,255,255,0.03);padding:20px;border-radius:12px;border:1px solid rgba(255,255,255,0.04)}
+.pricing-list{list-style:none;padding:0;margin:12px 0;color:var(--muted)}
+.contact .cta{margin-top:8px}
+.site-footer{padding:18px;text-align:center;color:rgba(255,255,255,0.45);border-top:1px solid rgba(255,255,255,0.04)}
+@media (max-width:640px){.hero h2{font-size:28px} .nav{display:none} .brand-text h1{font-size:16px}}
